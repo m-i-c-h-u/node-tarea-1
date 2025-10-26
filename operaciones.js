@@ -12,13 +12,13 @@ function leer() {
     const citas = JSON.parse(fs.readFileSync('citas.json', 'utf-8'));
     console.log("Citas registradas:");
     citas.forEach((cita, index) => {
-        console.log(`Cita ${index + 1}:`);
-        console.log(`Nombre: ${cita.nombre}`);
-        console.log(`Edad: ${cita.edad}`);
-        console.log(`Animal: ${cita.animal}`);
-        console.log(`Color: ${cita.color}`);
-        console.log(`Enfermedad: ${cita.enfermedad}`);
-        console.log('------------------');
+        console.log(`Cita ${index + 1}:
+        Nombre: ${cita.nombre}
+        Edad: ${cita.edad}
+        Animal: ${cita.animal}
+        Color: ${cita.color}
+        Enfermedad: ${cita.enfermedad}
+        ------------------`);
     });
 }
 
